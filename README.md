@@ -1,3 +1,10 @@
+OUTPUT:
+<img width="1447" height="720" alt="image" src="https://github.com/user-attachments/assets/1d5d50a6-b35b-4504-8b6c-cd0711dada2d" />
+
+<img width="691" height="624" alt="image" src="https://github.com/user-attachments/assets/5d82b3a9-c574-4c1c-88c3-1e48aa4ebb30" />
+<img width="764" height="690" alt="image" src="https://github.com/user-attachments/assets/c569d1a3-fd5e-43cc-b041-fffeb3e83b7e" />
+<img width="1115" height="426" alt="image" src="https://github.com/user-attachments/assets/ad9afc26-45d4-4471-b586-01bfe8e3c5b6" />
+<img width="1676" height="526" alt="image" src="https://github.com/user-attachments/assets/10cd0e14-971a-4cca-aa09-78e7025aadff" />
 
 
 #  Overview
@@ -7,9 +14,7 @@ This project visualizes every shot Kevin Durant has taken in his NBA career usin
 - Fadeaway signature shot breakdown (KD's most iconic move)
 -  short AI-powered natural language scouting report using Groq's LLaMA 3.3 70B
 
-Inspired by the classic Kobe Bryant shot chart notebook — rebuilt and extended for KD with modern analytics and an AI layer.
-
-##  Dataset
+#  Dataset
 
 Source: [NBA Shots Dataset — Kaggle (mexwell)](https://www.kaggle.com/datasets/mexwell/nba-shots)
 
@@ -42,7 +47,7 @@ Numbers alone don't tell a story. The Groq AI layer takes KD's stats and zone br
 
 ---
 
-##  How the Plots Work
+#  How the Plots Work
 
 # Shot Chart (Scatter Plot)
 Each dot = one shot attempt in KD's career.
