@@ -1,24 +1,28 @@
-OUTPUT:
-<img width="1447" height="720" alt="image" src="https://github.com/user-attachments/assets/1d5d50a6-b35b-4504-8b6c-cd0711dada2d" />
-
-<img width="691" height="624" alt="image" src="https://github.com/user-attachments/assets/5d82b3a9-c574-4c1c-88c3-1e48aa4ebb30" />
-<img width="764" height="690" alt="image" src="https://github.com/user-attachments/assets/c569d1a3-fd5e-43cc-b041-fffeb3e83b7e" />
-<img width="1115" height="426" alt="image" src="https://github.com/user-attachments/assets/ad9afc26-45d4-4471-b586-01bfe8e3c5b6" />
-<img width="1676" height="526" alt="image" src="https://github.com/user-attachments/assets/10cd0e14-971a-4cca-aa09-78e7025aadff" />
-
 
 #  Overview
-This project visualizes every shot Kevin Durant has taken in his NBA career using real shot-level data. Beyond basic shot charts, it introduces three original analytical layers:
+This project visualizes every shot Kevin Durant has taken in his NBA career using real shot-level data from *2004 to 2023* . Beyond basic shot charts, it introduces three original analytical layers:
 
-- Clutch vs Normal** shot distribution comparison
+- Clutch vs Normal shot distribution comparison
 - Fadeaway signature shot breakdown (KD's most iconic move)
 -  short AI-powered natural language scouting report using Groq's LLaMA 3.3 70B
+
+OUTPUT:
+<img width="1447" height="720" alt="image" src="https://github.com/user-attachments/assets/1d5d50a6-b35b-4504-8b6c-cd0711dada2d" />
+(Every KD shot)
+<img width="691" height="624" alt="image" src="https://github.com/user-attachments/assets/5d82b3a9-c574-4c1c-88c3-1e48aa4ebb30" />
+(clutch vs normal)
+<img width="764" height="690" alt="image" src="https://github.com/user-attachments/assets/c569d1a3-fd5e-43cc-b041-fffeb3e83b7e" />
+(fadeaway breakdown)
+<img width="1115" height="426" alt="image" src="https://github.com/user-attachments/assets/ad9afc26-45d4-4471-b586-01bfe8e3c5b6" />
+(FG % by year, proving him as one of the most consistent players ever)
+<img width="1676" height="526" alt="image" src="https://github.com/user-attachments/assets/10cd0e14-971a-4cca-aa09-78e7025aadff" />
+(A.I report- ZOOM for clarity.)
 
 #  Dataset
 
 Source: [NBA Shots Dataset — Kaggle (mexwell)](https://www.kaggle.com/datasets/mexwell/nba-shots)
 
-The dataset contains ball-by-ball shot data for every NBA player from 2004 to 2023, split into one CSV per season.
+The dataset contains ball by ball shot data for every NBA player from 2004 to 2023, split into one CSV per season.
 
 # Key columns used:
  `PLAYER_NAME`  Player who took the shot 
